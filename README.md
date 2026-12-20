@@ -87,3 +87,7 @@
 *   打包和测试 Android/iOS 目标。
 *   添加更多文件类型的图标和预览。
 *   实现可配置的排序方式（按大小、修改日期等）。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
